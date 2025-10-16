@@ -92,7 +92,7 @@ store.on("error",()=>{
     }
 
     app.get("/",(req,res)=>{
-        res.send("its working properly");
+        res.redirect("/listing");
     });
 
 app.use((req, res, next) => {
